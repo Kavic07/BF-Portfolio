@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* .image-shape {
+  clip-path: path(
+    "M40 0 H360 Q420 0 420 60 V420 Q420 460 360 460 H80 Q0 460 0 380 V80 Q0 0 80 0 Z"
+  );
+}
+
+.image-shape-inner {
+  clip-path: inherit;
+} */
